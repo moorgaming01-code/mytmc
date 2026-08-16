@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en" style="background: rgba(0,0,0,0);">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/production.css?v=3" />
+    <title>Pill Press Production</title>
+</head>
+<body style="background: rgba(0,0,0,0);">
+    <div id="production-overlay" class="production-overlay hidden">
+        <div class="production-card">
+            <div class="production-header">
+                <div class="press-icon" aria-hidden="true">🏭</div>
+                <div class="header-copy">
+                    <div id="prod-stage" class="prod-stage">PREPARING</div>
+                    <div id="prod-recipe" class="prod-recipe"></div>
+                </div>
+                <div id="prod-grade" class="prod-grade grade-ok" title="Calibration grade">OK</div>
+            </div>
+            <div class="production-body">
+                <div id="prod-description" class="prod-description">Checking ingredients...</div>
+                <div class="prod-progress-wrap">
+                    <div class="prod-progress-track">
+                        <div id="prod-progress-fill" class="prod-progress-fill"></div>
+                    </div>
+                    <span id="prod-progress-text" class="prod-progress-text">0%</span>
+                </div>
+            </div>
+            <div id="prod-status" class="prod-status">Press online</div>
+        </div>
+    </div>
+
+    <div id="result-overlay" class="result-overlay hidden">
+        <div class="result-card">
+            <div id="result-icon" class="result-icon">✓</div>
+            <div id="result-title" class="result-title">BATCH COMPLETE</div>
+            <div id="result-subtitle" class="result-subtitle"></div>
+            <div id="result-body" class="result-body"></div>
+            <div id="result-footer" class="result-footer"></div>
+        </div>
+    </div>
+
+    <script src="js/production.js"></script>
+</body>
+</html>
